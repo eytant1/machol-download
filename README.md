@@ -6,7 +6,7 @@
 
 ## התקנה
 
-1. נכנסים ל**[גרסה האחרונה](https://github.com/eytant1/machol-download/releases/latest)**.
+1. נכנסים לדף [**הגרסה האחרונה**](https://github.com/eytant1/machol-download/releases/latest).
 2. מורידים מתוך **Assets** את קובץ ההתקנה. שמו מתחיל ב:
 
    `Machol-Setup`
